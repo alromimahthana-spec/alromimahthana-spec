@@ -1,6 +1,7 @@
 👋 Hi, I'm Thanaa from Sana'a, Yemen
 
-🎓 English Diploma at Translation & Languages Center - Sana'a University 
+🎓 English Diploma at Translation & Languages Center - Sana'a University  
+
 🤖 AI & Bot Builder - I build bots for real businesses
 
 💼 What I Build:
