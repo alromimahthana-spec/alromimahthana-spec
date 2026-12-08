@@ -1,16 +1,14 @@
-## Hi there 👋
+👋 Hi, I'm Thanaa from Sana'a, Yemen
 
-<!--
-**alromimahthana-spec/alromimahthana-spec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 English Diploma at Translation & Languages Center - Sana'a University 
+🤖 AI & Bot Builder - I build bots for real businesses
 
-Here are some ideas to get you started:
+💼 What I Build:
+- 🦷 Clinic Bots - Booking & Patient Follow-up
+- 👗 Abaya Shop Bots - Orders & Customer Service
+- ✨ Gold Store Bots - Prices & Orders
+- 🍽️ Restaurant Bots - Menu, Delivery & Table Booking
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📱 My Bots Work On: WhatsApp | Telegram | Instagram
+
+📩 Let's work together - DM me on Instagram: @thanaa.codes
